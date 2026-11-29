@@ -1,0 +1,10 @@
+include LICENSE README.md pyproject.toml
+recursive-include src/smschi *.py py.typed
+recursive-include tests *.py
+recursive-include examples *.py
+exclude .env .env.* .pypirc
+prune artifacts
+prune .build-tools
+prune .venv
+prune build
+prune dist

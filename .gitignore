@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+artifacts/
+.build-tools/
+.venv/
+.env
+.env.*
+.pypirc
+.npmrc
