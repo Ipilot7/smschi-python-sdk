@@ -1,8 +1,20 @@
 # SMSchi SDK для Python
 
+[![PyPI](https://img.shields.io/pypi/v/smschi-sdk)](https://pypi.org/project/smschi-sdk/)
+
+**SDK SMSchi:** [JavaScript / TypeScript · npm](https://www.npmjs.com/package/@smschi/sdk) · [Python · PyPI](https://pypi.org/project/smschi-sdk/) · [Dart · pub.dev](https://pub.dev/packages/smschi_sdk)
+
 **`smschi-sdk` 0.1.0**, импорт **`smschi`**, Python **≥3.10**. Синхронный клиент на стандартной библиотеке Python, без runtime-зависимостей. Лицензия MIT, полный текст — в `LICENSE`.
 
-Пакет **не опубликован в PyPI или GitHub**. Ниже описана только локальная установка; наличие документации не означает проверенную реальную доставку SMS.
+Пакет **опубликован в [PyPI](https://pypi.org/project/smschi-sdk/)**. Исходники доступны в [GitHub](https://github.com/Ipilot7/smschi-python-sdk). Публикация пакета не означает проверенную реальную доставку SMS.
+
+## Установка из PyPI
+
+```sh
+python -m pip install smschi-sdk
+```
+
+Для фиксации этой версии: `python -m pip install smschi-sdk==0.1.0`. Импорт: `from smschi import SmschiClient`.
 
 ## Локальная установка
 
@@ -198,4 +210,4 @@ from smschi import (
 python -c 'from pathlib import Path; p = Path("examples/send.py"); compile(p.read_text(encoding="utf-8"), str(p), "exec"); print("syntax OK")'
 ```
 
-Эта проверка не доказывает успешную авторизацию, доступность API, отправку, доставку, стоимость или совместимость с будущими изменениями сервера. Здесь не заявляются публикация пакета или результаты production-проверок.
+Эта проверка не доказывает успешную авторизацию, доступность API, отправку, доставку, стоимость или совместимость с будущими изменениями сервера. Здесь не заявляются результаты production-проверок отправки или доставки SMS.
